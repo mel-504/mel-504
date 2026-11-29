@@ -9,7 +9,7 @@ Ici, je raconte tout mon parcours, de débutante à experte : mes réussites, me
 
 ## 📫 Me suivre
 
-LinkedIn · TikTok · Instagram : liens à ajouter.
+[LinkedIn](https://www.linkedin.com/in/mel504) · [TikTok](https://www.tiktok.com/@mel504.it) · Instagram : bientôt
 
 ## 🛠️ Ce que j'apprends
 
