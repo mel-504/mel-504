@@ -61,7 +61,7 @@ Deux vieux PC transformés en labo : un serveur et un labo cyber isolé. Du prem
 | Lancer des applis en quelques clics | Docker, Portainer | à venir |
 | Bloquer les pubs et surveiller mes services | Pi-hole, Uptime Kuma | à venir |
 | Sauvegarder automatiquement mes VM | Proxmox Backup | à venir |
-| Mon wiki de notes et mon gestionnaire de mots de passe | Wiki.js, Vaultwarden | à venir |
+| Mon wiki de notes | Wiki.js | à venir |
 | Parc informatique et tickets | GLPI, Debian | à venir |
 | Mon domaine Active Directory | Windows Server, AD, DNS, DHCP | à venir |
 | Créer des comptes automatiquement | PowerShell, Active Directory | à venir |
